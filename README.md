@@ -15,7 +15,7 @@ Dự án triển khai hai bộ giải trong cùng một repository. Hai thuật 
 ## 1. Cấu trúc dự án
 
 ```text
-xep_lich_ai_github/
+TimeTable backtracking and bat algorithm and GUI/
 ├── main.py                         # Điểm chạy chung, chọn thuật toán bằng CLI
 ├── gui.py                          # Giao diện desktop PySide6
 ├── run_gui.bat                     # Mở giao diện trên Windows
