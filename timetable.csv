@@ -1,0 +1,13 @@
+﻿Ma buoi hoc,Lop,Ngay,Tiet,Mon hoc,Giang vien,Phong
+A_DB_1,KTPM-K51A,Thu 2,1,Co so du lieu,GV03,LAB02
+A_PY_1,KTPM-K51A,Thu 2,2,Lap trinh Python,GV01,LAB01
+A_MATH_2,KTPM-K51A,Thu 3,3,Toan roi rac,GV02,P102
+A_PY_2,KTPM-K51A,Thu 3,4,Lap trinh Python,GV01,LAB02
+A_MATH_1,KTPM-K51A,Thu 4,2,Toan roi rac,GV02,P101
+A_DB_2,KTPM-K51A,Thu 5,1,Co so du lieu,GV03,LAB01
+B_MATH_2,KTPM-K51B,Thu 2,2,Toan roi rac,GV02,P102
+B_DB_2,KTPM-K51B,Thu 2,4,Co so du lieu,GV03,LAB02
+B_DB_1,KTPM-K51B,Thu 3,2,Co so du lieu,GV03,LAB01
+B_MATH_1,KTPM-K51B,Thu 3,4,Toan roi rac,GV02,P101
+B_PY_1,KTPM-K51B,Thu 4,2,Lap trinh Python,GV01,LAB02
+B_PY_2,KTPM-K51B,Thu 5,3,Lap trinh Python,GV01,LAB01
