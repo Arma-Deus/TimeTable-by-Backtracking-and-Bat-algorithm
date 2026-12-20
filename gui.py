@@ -653,6 +653,14 @@ class MainWindow(QMainWindow):
 
     def _on_run_completed(self, results: dict) -> None:
         self.results = results
+        if "bat" in results and "backtracking" not in results:
+            index = self.schedule_combo.findData("bat")
+            self.schedule_combo.setCurrentIndex(index)
+
+        elif "backtracking" in results and "bat" not in results:
+            index = self.schedule_combo.findData("backtracking")
+        self.schedule_combo.setCurrentIndex(index)
+
         self.run_button.setEnabled(True)
         self.run_button.setText("▶   BẮT ĐẦU XẾP LỊCH")
         if "_fatal" in results:
