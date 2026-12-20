@@ -170,17 +170,3 @@ python -m unittest discover -s tests -v
 - Số liệu thời gian phải lấy trên máy thực nghiệm của nhóm.
 - Dữ liệu hiện tại chỉ là dữ liệu minh họa; thay bằng dữ liệu thực tế nếu đề tài có.
 
-## 11. Đưa dự án lên GitHub
-
-Tạo repository mới rồi mở Terminal tại thư mục dự án:
-
-```bash
-git init
-git add .
-git commit -m "Add timetable scheduling with Backtracking and BAT"
-git branch -M main
-git remote add origin https://github.com/<username>/<repository>.git
-git push -u origin main
-```
-
-Thay `<username>` và `<repository>` bằng thông tin repository của bạn.
