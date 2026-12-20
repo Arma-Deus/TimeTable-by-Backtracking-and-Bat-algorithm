@@ -6,7 +6,7 @@ Dự án triển khai hai bộ giải trong cùng một repository. Hai thuật 
 
 | STT | Họ và tên sinh viên | Mã số sinh viên | Phân công công việc | Tiến độ hoàn thành |
 |:---:|----------------------|:---------------:|---------------------|:------------------:|
-| 1 | Phạm Nguyễn Hoàng Việt | 31251024076 | Viết code chạy demo, viết chương 4 | 100% |
+| 1 | Phạm Nguyễn Hoàng Việt | 31251024076 | Viết code chạy demo, làm giao diện GUI, viết chương 4 | 100% |
 | 2 | Trần Trọng Nguyễn | 31252025718 | Viết chương 2, chương 3 | 100% |
 | 3 | Lê Phước Thiện | 31251025722 | Làm slide, viết chương 5 | 100% |
 | 4 | Lê Nguyễn Minh Khôi | 31251026324 | Thuyết trình, viết chương 1, chương 6 | 100% |
